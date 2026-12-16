@@ -3,17 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf7f0">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ryuspaper">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" sizes="192x192" href="../assets/ryuspaper-192.png">
 <title>영등포 쪽방을 옮긴 주민, 두 번째 이사를 기다리다 · Ryuspaper</title>
 <link rel="stylesheet" href="../assets/newsroom.css">
 <script src="../assets/video-player.js" defer></script>
 <style>
 :root{--article-rule:#d6ccbd}
 *{box-sizing:border-box}body{background:var(--paper);font:17px/1.9 var(--sans)}
-main{width:min(100%,46rem);margin:auto;padding:1.5rem 1.2rem 4rem;overflow-wrap:break-word;word-break:keep-all}
+main{width:min(100%,var(--article-width,46rem));margin:auto;padding:1.5rem 1.2rem 4rem;overflow-wrap:break-word;word-break:keep-all}
+main article{font:var(--article-size,17px)/1.9 var(--article-font,var(--sans))}
 nav{display:flex;justify-content:space-between;gap:1rem;border-bottom:2px solid var(--ink);padding:.3rem 0 1rem;font:700 13px/1.4 var(--sans)}
 nav a:first-child{font:800 23px/1 var(--sans);color:var(--ink);text-decoration:none;letter-spacing:-.04em}
 a{color:var(--accent);text-decoration:underline;text-underline-offset:.22em}
-h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.25;font-weight:850;word-break:keep-all;letter-spacing:-.05em;margin:1.55rem 0 1.2rem}
+h1{font-size:clamp(var(--headline-min,2rem),6vw,var(--headline-max,3.5rem));line-height:1.25;font-weight:850;word-break:keep-all;letter-spacing:-.05em;margin:1.55rem 0 1.2rem}
 .story-type{font:750 12px/1.4 var(--sans);color:var(--accent);margin:1.4rem 0 0}
 .story-type + h1{margin-top:.55rem}
 h2{font-size:1.22rem;line-height:1.4;margin:2rem 0 .55rem}p{margin:1.15em 0}
@@ -26,16 +33,22 @@ footer{margin-top:1.7rem;border-top:1px solid var(--article-rule)}
 footer:has(p:empty){display:none}
 </style>
 </head>
-<body><main>
+<body><main class="article-font-pretendard article-size-normal article-layout-standard">
 <nav><a href="../index.html">Ryuspaper</a> <a href="../planning.html">기획기사 목록</a></nav>
 <article>
 <p class="story-type">기획기사</p>
 <h1>영등포 쪽방을 옮긴 주민, 두 번째 이사를 기다리다</h1>
+
+
 <figure class="story-cover"><img src="../assets/yeongdeungpo-cover.webp" width="1536" height="1024" alt="겨울 저녁, 철도 고가 옆 골목을 그린 표지"><figcaption>AI 생성 편집 일러스트</figcaption></figure>
 <p class="lead">2026년 12월 9일, 서울 영등포 쪽방촌 임시이주시설에서 한 주민이 이재명 대통령에게 이사한 뒤의 생활을 이야기했다. 청와대가 공개한 면담 기록에 따르면 그는 쪽방에 살 때보다 지내기가 한결 나아졌다고 했다. 그러고는 아직 쪽방에 남은 이웃을 걱정했다.</p>
+
 <p>대통령이 그날 둘러본 임시 거처는 영등포역 고가 아래에 있다. 영등포구의회 현장방문 자료를 보면 해상용 컨테이너로 지은 건물 세 동에 방 96실이 들어섰다. 방 하나는 12㎡. 화장실과 샤워실, 주방은 함께 쓴다. 먼저 옮긴 주민은 이곳에서 앞으로 한 번 더 이사해야 한다.</p><p>주민이 돌아올 집까지 짓는다는 계획은 2020년 1월 공개됐다. 국토교통부와 서울시, 영등포구가 내놓은 순서는 주민의 임시 거처를 마련하고, 비워진 터에 임대주택을 짓고, 집이 완성되면 기존 주민이 돌아오는 것이었다. 입주 목표는 2023년이었다.</p><p>첫 임시이주시설은 2025년 6월 준공됐다. 국토교통부에 따르면 그해 7월부터 먼저 개발할 부지의 주민을 옮겼다. 이듬해 3월 9일 국토부가 발표한 현황에서 96실 가운데 76실은 입주를 마쳤다. 3실은 그달 입주 예정이었고, 17실은 입주 포기 등으로 비어 있었다. 국토부가 그때 안내한 공공임대 입주 시점은 2029년이었다.</p><figure><img src="../assets/yeongdeungpo-housing-chart.svg" alt="입주 완료 76실, 3월 입주 예정 3실, 입주 포기 등 공실 17실"><figcaption>처음 조성한 임시이주시설 96실을 같은 날, 같은 단위로 나눈 수치다. 추가로 건설할 60호와는 별개의 집계다. <a href="https://m.korea.kr/news/policyNewsView.do?newsId=148960542" target="_blank" rel="noopener noreferrer">그래프 원자료</a></figcaption></figure><p>12월 현장 방문 때 이성훈 한국토지주택공사(LH) 사장은 후속 부지에 약 48명이 살고 있다고 보고했다. 추가 임시 거처 60호를 지어 2027년 6월 주민을 들인 뒤 그 부지를 철거한다는 계획이다. 임시이주시설에서 대통령을 만난 다른 주민은 여전히 쪽방에 살고 있었다. 그는 이사가 빨라지기를 바랐다.</p><p>먼저 옮긴 주민이 다음으로 들어갈 집의 설계도 바뀌었다. 첫 발표에서 주민용 영구임대는 16㎡형이었다. 2026년 12월 현장 보고에선 21㎡형으로 넓어졌다. 지금 함께 쓰는 화장실과 샤워실, 주방을 집 안에 둘 계획이다. 청와대가 밝힌 전체 공급 계획 846호 가운데, 기존 쪽방 주민에게 배정할 공공임대는 LH 현장 보고 기준 354호다.</p><p>집의 크기만큼 중요한 건 들어갈 자격과 비용이다. LH 토지주택연구원의 2022년 보고서는 이주대책을 검토할 당시 주민공람 공고의 3개월 전부터 보상 착수까지 계속 산 등록 주민 등을 주로 고려했다고 적었다. 공공임대 입주자 선정 기준은 별도로 마련해야 한다고 했다. 2020년 국토부가 제시한 보증금 161만 원과 월 임대료 3만 2천 원은 당시 16㎡형에 대한 수치다. 현재 계획의 21㎡형 계약금액은 확인한 자료에 없었다.</p><p>영등포구의회가 2025년에 받은 자료에는 첫 임시이주시설을 2029년 12월까지, 먼저 짓는 임대주택에 들어갈 때까지 운영한다고 적혀 있다. 청와대가 12월 발표한 새 입주 목표는 2030년이다. 12㎡ 방에서 퇴거와 입주 사이에 공백 없이 지낼 수 있는지, 바뀐 일정에 맞춰 시설 운영을 연장했는지는 공개 자료에서 확인되지 않았다.</p>
+
 <section aria-labelledby="sources"><h2 id="sources">공개 자료와 원문</h2><p><a href="https://www.korea.kr/briefing/presidentView.do?newsId=148977597" target="_blank" rel="noopener noreferrer">취재의 출발점이 된 원문</a></p><ul><li><a href="https://www.korea.kr/briefing/presidentView.do?newsId=148977597" target="_blank" rel="noopener noreferrer">청와대 2026년 12월 9일 안귀령 부대변인 서면브리핑</a></li><li><a href="https://www.president.go.kr/videos/i0igdjIg" target="_blank" rel="noopener noreferrer">청와대 2026년 12월 9일 영등포 현장 영상과 자막</a></li><li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148868413" target="_blank" rel="noopener noreferrer">국토교통부 2020년 1월 20일 영등포 쪽방촌 정비계획 발표</a></li><li><a href="https://www.ydpc.go.kr/record/appendixDownload.do?key=4aee6bda898355491260178a650bdf4a87f2602bedb0a2927794ada172ea54fd6df92acca1738a24#page=2" target="_blank" rel="noopener noreferrer">영등포구의회 제264회 임시회 현장방문 계획과 첫 임시이주시설 현황</a></li><li><a href="https://m.korea.kr/news/policyNewsView.do?newsId=148960542" target="_blank" rel="noopener noreferrer">국토교통부 2026년 3월 9일 영등포 임시이주시설 입주 현황</a></li><li><a href="https://www.codil.or.kr/filebank/original/RK/OTKCRK221026/OTKCRK221026.pdf#page=180" target="_blank" rel="noopener noreferrer">LH 토지주택연구원 2022년 쪽방촌 일대 공공주택사업의 주민 재정착 제고 방안 연구</a></li></ul></section>
 <footer><p>재사용 권한을 확인한 현장 사진이 없어 사진을 싣지 않았다.</p></footer>
 </article>
-</main></body>
+</main>
+
+</body>
 </html>
